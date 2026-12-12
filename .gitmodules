@@ -1,0 +1,3 @@
+[submodule "session-handoff"]
+	path = session-handoff
+	url = https://github.com/manian1909/session-handoff.git
