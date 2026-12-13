@@ -21,6 +21,7 @@ A collection of Claude Code skills. Each folder holds one skill (`SKILL.md`, plu
 | [explain-back](explain-back) | Quizzes you on freshly written code so you understand it |
 | [standup-gen](standup-gen) | Writes a standup from git history and handoffs across repos |
 | [no-claude-credit](no-claude-credit) | Keeps Claude out of commits, PRs, author fields and docs as a contributor |
+| [human-commits](human-commits) | Small, terse, repo-matching commits instead of verbose agent-style ones |
 
 ## Install
 
