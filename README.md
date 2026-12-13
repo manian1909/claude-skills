@@ -20,6 +20,7 @@ A collection of Claude Code skills. Each folder holds one skill (`SKILL.md`, plu
 | [skill-linter](skill-linter) | Lints SKILL.md files for broken frontmatter and vague/overlapping triggers |
 | [explain-back](explain-back) | Quizzes you on freshly written code so you understand it |
 | [standup-gen](standup-gen) | Writes a standup from git history and handoffs across repos |
+| [no-claude-credit](no-claude-credit) | Keeps Claude out of commits, PRs, author fields and docs as a contributor |
 
 ## Install
 
